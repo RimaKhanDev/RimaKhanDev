@@ -2,7 +2,7 @@
 
 #Hi, I'm Rima Khan 👋
 
-### Assistant Engineer & Full Stack Developer at OMS IT
+#Assistant Engineer & Full Stack Developer at OMS IT
 
 **Full-Stack Development · MERN · React · TypeScript · AI-Assisted Applications**
 
